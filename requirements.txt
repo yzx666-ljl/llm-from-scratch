@@ -1,0 +1,13 @@
+# W1-W2 只需要这三个，别一次装全套
+torch>=2.4
+numpy
+tqdm
+
+# 后续阶段用到再加（注释状态先不动）
+# transformers
+# datasets
+# peft
+# trl
+# wandb
+# pytest
+# vllm        # 注意：Windows 上需 WSL2，或放到 Linux 服务器 / Colab 跑
