@@ -18,7 +18,7 @@
 
 | 周 | 任务 | 可验证的产出 | 状态 | 完成日期 |
 |---|---|---|---|---|
-| W1 | 手写 attention / MHA / RoPE / RMSNorm / SwiGLU | 与 `nn.MultiheadAttention` 对齐，max abs diff < 1e-5 | ⬜ | |
+| W1 | 手写 attention / MHA / RoPE / RMSNorm / SwiGLU | 与 `nn.MultiheadAttention` 对齐，max abs diff < 1e-5 | ✅ | |
 | W2 | 堆 mini GPT，过拟合 4 条样本 | train loss < 0.1 | ⬜ | |
 | W3 | 数据管线 + tokenizer | 中文语料 tokenize 后能抽 batch 并还原 | ⬜ | |
 | W4 | 预训练 ~50M 模型 | 训练曲线 + 验证集 ppl 数字 | ⬜ | |
